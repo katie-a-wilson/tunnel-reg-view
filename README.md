@@ -1,0 +1,1 @@
+Reads SSH tunnel and Neovim macro register definitions from environment variables, rendering a markdown table with strict exit codes on missing values.
